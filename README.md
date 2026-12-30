@@ -224,7 +224,7 @@ Hightop 展示了基于 Underscore 构建的强大能力：
 
 ## 技术文档
 
-面向开发者和集成方：[完整技术文档](https://underscore-1.gitbook.io/developers/)
+面向开发者和集成方：[完整技术文档](https://docs.underscore.finance/developers)
 
 你可以基于 Underscore 的基础设施进行开发，其中包含智能合约架构、Lego Partner 集成和安全模型的详细说明。已有 30 多个生产级合约文档和集成示例。
 

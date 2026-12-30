@@ -413,7 +413,7 @@ Underscore 的大部分收入来自这 20% 的 Vault 业绩费。Vault 用户赚
 - **跟踪你的头寸**：你的 Vault 份额会显示在任何兼容 ERC-20 的钱包中
 - **作为抵押品使用**：把份额存入 Ripe Protocol，以你的收益头寸借款
 - **随时提取**：在需要时把份额赎回为底层资产
-- **基于 Vaults 构建应用**：通过[技术文档](https://underscore-1.gitbook.io/developers)进行集成
+- **基于 Vaults 构建应用**：通过[技术文档](https://docs.underscore.finance/developers)进行集成
 - **查看实时 Vault 配置**：在 [Params Explorer](https://params.underscore.finance/vaults) 中查看当前参数和地址
 
 如果你想完整掌控自己的 DeFi 策略，也可以探索[可编程钱包](user-wallet.md)，配合自定义管理员、支付自动化等能力使用。
